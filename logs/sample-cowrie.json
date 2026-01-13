@@ -1,0 +1,8 @@
+{
+  "eventid": "cowrie.login.failed",
+  "username": "root",
+  "password": "123456",
+  "src_ip": "0.0.0.0",
+  "timestamp": "2026-01-13T10:00:00Z"
+}
+
